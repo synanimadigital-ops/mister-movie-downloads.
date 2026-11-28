@@ -1,0 +1,6 @@
+MM COMUNIDADE R1 LAB
+APK Android independente para testes. Nao substitui o Mister Movie original.
+AppId: com.mistermovie.comunidade | versionCode: 1 | Android 7.0+
+Validação CI: APK Signature Scheme v2 OK / ZIP OK / AAPT OK.
+O app usa o servidor de testes da Comunidade Cloudflare.
+Nao e uma versao de producao nem da Google Play.
