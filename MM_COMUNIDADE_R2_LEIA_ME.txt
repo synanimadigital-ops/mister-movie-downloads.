@@ -1,0 +1,2 @@
+MM Comunidade R2 LAB — 28/11/2026
+Baseado no mockup social minimalista aprovado. APK Android 7+, package com.mistermovie.comunidade, versaoCode 2. Certificado SHA-256 c0a7007d09b891415503d24be75a234fc5de47e9bcec97d873c27245583de98b. Instala sobre R1. Ambiente Cloudflare R2 de laboratorio; sem atualizar o Mister Movie R138. MP e conquistas serao integrados posteriormente.
